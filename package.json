@@ -1,0 +1,9 @@
+{
+  "name": "systemhealth-tray",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Menu bar system health notifier (concept code).",
+  "scripts": {
+    "dev": "node src/mock.js"
+  }
+}
