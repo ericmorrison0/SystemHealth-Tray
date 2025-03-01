@@ -1,1 +1,13 @@
-AGENTS.md
+node_modules
+.DS_Store
+.env.local
+# build files
+dist
+coverage
+# logs
+*.log
+# random
+.tmp
+# cache
+.cache
+node_modules
