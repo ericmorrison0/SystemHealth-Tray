@@ -4,6 +4,7 @@
   "private": true,
   "description": "Menu bar system health notifier (concept code).",
   "scripts": {
-    "dev": "node src/mock.js"
+    "dev": "node src/mock.js",
+    "test": "node test/rules.test.js"
   }
 }
