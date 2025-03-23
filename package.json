@@ -6,5 +6,7 @@
   "scripts": {
     "dev": "node src/mock.js",
     "test": "node test/rules.test.js"
-  }
+  },
+  "bin": "sht",
+  "main": "src/cli.js"
 }
